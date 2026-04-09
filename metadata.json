@@ -1,0 +1,5 @@
+{
+  "name": "DAT.co Monitor",
+  "description": "A financial dashboard for monitoring Digital Asset Treasury (DAT) companies, featuring mNAV indicators and AI-powered insights.",
+  "requestFramePermissions": []
+}
